@@ -1,0 +1,150 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Analyzer</title>
+   <link rel="stylesheet" href="./css/Style.css">
+</head>
+<body>
+   
+<header></header>
+
+<main>
+      
+   <div style="text-align: center;">
+    <a href="signup.html"><button style="width: 100px; height: 50px;">Signup</button></a>
+    <br><br>
+   <a href="Login.html"><button  style="width: 100px; height: 50px;">Login</button></a>
+   </div>
+</main>
+<footer></footer>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Analyzer</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+            min-height: 100vh;
+            min-height: 100svh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #4f46e5 0%, #1e3a8a 100%);
+            padding: 20px;
+            gap: 20px;
+        }
+
+        .welcome-card {
+            width: 100%;
+            max-width: 400px;
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 40px 32px;
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+            text-align: center;
+            margin-top: auto;
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #f97316, #ea580c);
+            color: #fff;
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 14px;
+        }
+
+        .welcome-card h1 {
+            font-size: 1.6rem;
+            color: #1e3a8a;
+            margin-bottom: 6px;
+        }
+
+        .subtitle {
+            font-size: 0.92rem;
+            color: #6b7280;
+            margin-bottom: 30px;
+        }
+
+        .actions {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 13px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: transform 0.15s ease, box-shadow 0.2s ease;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #4f46e5, #1e3a8a);
+            color: #fff;
+        }
+
+        .btn-outline {
+            background: #fff;
+            color: #4f46e5;
+            border: 2px solid #4f46e5;
+        }
+
+        .btn:hover,
+        .btn:focus-visible {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 18px rgba(79, 70, 229, 0.3);
+            outline: none;
+        }
+
+        footer {
+            width: 100%;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.85rem;
+            margin-top: auto;
+        }
+
+        @media (max-width: 480px) {
+            body { padding: 16px; }
+            .welcome-card { padding: 30px 22px; }
+            .welcome-card h1 { font-size: 1.35rem; }
+        }
+    </style>
+</head>
+<body>
+    <main class="welcome-card">
+        <div class="brand">😀</div>
+        <h1>Welcome to Code Analyzer</h1>
+        <p class="subtitle">Apna account banaiye ya login kariye</p>
+
+        <div class="actions">
+            <a class="btn btn-primary" href="Login.html">Login</a>
+            <a class="btn btn-outline" href="Signup.html">Signup</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Code Analyzer</p>
+    </footer>
+</body>
+</html>

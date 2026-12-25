@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Analyzer</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+            background: #f3f4f9;
+            color: #1f2937;
+            min-height: 100vh;
+            min-height: 100svh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            width: 100%;
+            background: linear-gradient(135deg, #4f46e5 0%, #1e3a8a 100%);
+            color: #fff;
+            text-align: center;
+            padding: 56px 20px 64px;
+        }
+
+        header h1 {
+            font-size: clamp(1.6rem, 4vw, 2.4rem);
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 0.98rem;
+            opacity: 0.9;
+        }
+
+        main {
+            width: 100%;
+            max-width: 1000px;
+            margin: -36px auto 0;
+            padding: 0 20px 40px;
+            flex: 1;
+        }
+
+        .search-box {
+            background: #fff;
+            border-radius: 12px;
+            padding: 6px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+            margin-bottom: 28px;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 13px 16px;
+            border: 1px solid transparent;
+            outline: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: inherit;
+            background: #f9fafb;
+            transition: border-color 0.2s, background 0.2s;
+        }
+
+        .search-box input:focus {
+            border-color: #4f46e5;
+            box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+            background: #fff;
+        }
+
+        .section-title {
+            font-size: 1.25rem;
+            color: #1e3a8a;
+            margin-bottom: 16px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+            gap: 18px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 14px;
+            padding: 22px 20px;
+            text-decoration: none;
+            color: #1f2937;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+            border-left: 4px solid #4f46e5;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .card:hover,
+        .card:focus-visible {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+            outline: none;
+        }
+
+        .card h3 {
+            font-size: 1rem;
+            color: #1e3a8a;
+        }
+
+        .card p {
+            font-size: 0.85rem;
+            color: #6b7280;
+            line-height: 1.4;
+        }
+
+        .card .open {
+            margin-top: auto;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #4f46e5;
+        }
+
+        .no-result {
+            display: none;
+            text-align: center;
+            color: #6b7280;
+            padding: 20px;
+        }
+
+        footer {
+            width: 100%;
+            text-align: center;
+            color: #6b7280;
+            font-size: 0.85rem;
+            padding: 20px;
+        }
+
+        @media (max-width: 480px) {
+            header { padding: 40px 16px 52px; }
+            header p { font-size: 0.92rem; }
+            main { padding: 0 16px 30px; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Code Analyzer</h1>
+        <p>Kisi bhi program ko chuniye aur check kariye</p>
+    </header>
+
+    <main>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Program search kariye..." aria-label="Search programs">
+        </div>
+
+        <h2 class="section-title">Available Programs</h2>
+
+        <div class="grid" id="programGrid">
+            <a class="card" href="./Pages/Evenodd.html">
+                <h3>Even / Odd Checker</h3>
+                <p>Check whether a number is even or odd.</p>
+                <span class="open">Open &rarr;</span>
+            </a>
+            <a class="card" href="./Pages/Gradecalculator.html">
+                <h3>Grade Calculator</h3>
+                <p>Find the grade based on marks.</p>
+                <span class="open">Open &rarr;</span>
+            </a>
+            <a class="card" href="./Pages/Lagest3.html">
+                <h3>Greatest Among 3 Numbers</h3>
+                <p>Find the largest of three numbers.</p>
+                <span class="open">Open &rarr;</span>
+            </a>
+            <a class="card" href="./Pages/Leapyearchecker.html">
+                <h3>Leap Year Checker</h3>
+                <p>Check if a year is a leap year.</p>
+                <span class="open">Open &rarr;</span>
+            </a>
+            <a class="card" href="./Pages/Numbercheck.html">
+                <h3>Number Check (+, -, 0)</h3>
+                <p>Check if a number is positive, negative or zero.</p>
+                <span class="open">Open &rarr;</span>
+            </a>
+            <a class="card" href="./Pages/Simplecalculator.html">
+                <h3>Simple Calculator</h3>
+                <p>Perform basic arithmetic operations.</p>
+                <span class="open">Open &rarr;</span>
+            </a>
+            <a class="card" href="./Pages/Traficlightsystem.html">
+                <h3>Traffic Light System</h3>
+                <p>Know what action to take for each light.</p>
+                <span class="open">Open &rarr;</span>
+            </a>
+            <a class="card" href="./Pages/Triangletypechecker.html">
+                <h3>Triangle Type Checker</h3>
+                <p>Identify equilateral, isosceles or scalene.</p>
+                <span class="open">Open &rarr;</span>
+            </a>
+            <a class="card" href="./Pages/VotingEligibility.html">
+                <h3>Voting Eligibility</h3>
+                <p>Check if a person is eligible to vote.</p>
+                <span class="open">Open &rarr;</span>
+            </a>
+        </div>
+
+        <p class="no-result" id="noResult">Koi program nahi mila.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Code Analyzer</p>
+    </footer>
+
+    <script>
+        const searchInput = document.getElementById('searchInput');
+        const cards = document.querySelectorAll('#programGrid .card');
+        const noResult = document.getElementById('noResult');
+
+        searchInput.addEventListener('input', () => {
+            const term = searchInput.value.toLowerCase().trim();
+            let found = 0;
+
+            cards.forEach(card => {
+                const match = card.textContent.toLowerCase().includes(term);
+                card.style.display = match ? '' : 'none';
+                if (match) found++;
+            });
+
+            noResult.style.display = (term !== '' && found === 0) ? 'block' : 'none';
+        });
+    </script>
+</body>
+</html>
